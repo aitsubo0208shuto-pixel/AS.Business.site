@@ -117,6 +117,19 @@ section{padding:72px 0}
 .quote p{font-family:"Shippori Mincho",serif;font-size:19px;line-height:1.9;margin:0 0 16px;position:relative;z-index:1}
 .quote small{color:#d4af37;font-weight:700;letter-spacing:.08em}
 
+/* Vision */
+.vision{background:#12293d;color:#eef3f8;position:relative;overflow:hidden}
+.vision::before{content:"VISION";position:absolute;right:-6px;top:14px;font-family:"Shippori Mincho",serif;font-size:clamp(84px,14vw,168px);font-weight:800;letter-spacing:.03em;color:rgba(212,175,55,.09);line-height:1;pointer-events:none}
+.vision .wrap{position:relative;z-index:1}
+.vision .sec-label{color:#d4af37}
+.vision h2{font-family:"Shippori Mincho",serif;font-size:clamp(30px,4.6vw,44px);line-height:1.5;margin:0;max-width:840px;font-weight:800}
+.vision h2 em{font-style:normal;color:#d4af37}
+.vision-rule{width:56px;height:3px;background:#d4af37;border-radius:2px;margin:22px 0 0}
+.vision-body{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px;max-width:980px}
+@media(max-width:760px){.vision-body{grid-template-columns:1fr;gap:16px}}
+.vision-body p{margin:0;font-size:15.5px;line-height:1.95;color:rgba(238,243,248,.9)}
+.vision-body p b{color:#fff}
+
 /* Pillars */
 .pillars{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -223,6 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
       <span class="hero-loc"><i></i> Fukuoka, Japan</span>
       <nav class="hero-nav" aria-label="ページ内案内">
         <a href="#about">プロフィール</a>
+        <a href="#vision">ビジョン</a>
         <a href="#business">事業紹介</a>
         <a href="#event">今後の予定</a>
         <a href="#contact">連絡する</a>
@@ -284,6 +298,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
           <p style="font-family:inherit;font-size:13.5px;line-height:1.8;margin:0;color:#dbe6f0">営業色の強い誘い方はしません。市場の話、体のこと、フットサルのこと — まずは気軽に話すところから。興味があれば、その先を一緒に考えましょう。</p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="vision" id="vision">
+  <div class="wrap">
+    <p class="sec-label reveal">Vision</p>
+    <h2 class="reveal">良いモノを<em>仕組み化</em>し、<br><em>自由と環境</em>を増やす。</h2>
+    <div class="vision-rule reveal" aria-hidden="true"></div>
+    <div class="vision-body">
+      <p class="reveal">どれだけ良い製品や仕組みがあっても、無理な頑張りだけでは続きません。食・美容・健康・コミュニティの現場で本当に価値あるものを形にし、再現性のある仕組みとして届けることで、時間や場所にとらわれない自由をつくります。</p>
+      <p class="reveal">その先に目指すのは、人と人が自然につながり、新しい一歩を踏み出せる<b>「仲間が集まる環境」</b>を増やすことです。</p>
     </div>
   </div>
 </section>
